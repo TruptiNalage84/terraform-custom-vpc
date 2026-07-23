@@ -1,0 +1,9 @@
+# Terraform Binary and State files
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# SSH Private / Public Keys
+Customkey
+Customkey.pub
+*.pem
